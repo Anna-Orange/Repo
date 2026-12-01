@@ -12,9 +12,10 @@
 			<Metadata name="AccumulationRegister.Продажи.Resource.Количество" id="dafae912-c4de-43a9-8215-00038943f364"/>
 			<Metadata name="AccumulationRegister.Продажи.Dimension.Клиент" id="fdac0884-78f3-49c3-8bf3-69d24af68e99"/>
 		</Metadata>
-		<Metadata name="Catalog.Клиенты" id="f82adf82-07ff-4ea5-85bc-e18a78a968d9" configVersion="6ccae4eedbe11146b856073d5d2a4e9d00000000">
+		<Metadata name="Catalog.Клиенты" id="f82adf82-07ff-4ea5-85bc-e18a78a968d9" configVersion="a6641b241ef46a468a2e53f252947ef400000000">
 			<Metadata name="Catalog.Клиенты.Attribute.Телефон" id="6062e531-af76-447c-aa25-1002dcb46522"/>
 			<Metadata name="Catalog.Клиенты.Attribute.Адрес" id="7b4737dc-daf3-424b-8c7f-dd2b8e937515"/>
+			<Metadata name="Catalog.Клиенты.Attribute.Договор" id="8adb931f-3018-41e5-ae89-d65e03ecb060"/>
 		</Metadata>
 		<Metadata name="Catalog.Поставщики" id="ac70ecca-5449-4d1a-a3bb-4232c63b1d49" configVersion="68e76400b433cd4b847a6582de058ef200000000">
 			<Metadata name="Catalog.Поставщики.TabularSection.Договора.Attribute.ДатаОкончания" id="aaee37bf-17d4-4e60-8eaa-1200370f490e"/>
