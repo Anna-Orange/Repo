@@ -12,7 +12,7 @@
 			<Metadata name="AccumulationRegister.Продажи.Resource.Количество" id="dafae912-c4de-43a9-8215-00038943f364"/>
 			<Metadata name="AccumulationRegister.Продажи.Dimension.Клиент" id="fdac0884-78f3-49c3-8bf3-69d24af68e99"/>
 		</Metadata>
-		<Metadata name="Catalog.Клиенты" id="f82adf82-07ff-4ea5-85bc-e18a78a968d9" configVersion="a6641b241ef46a468a2e53f252947ef400000000">
+		<Metadata name="Catalog.Клиенты" id="f82adf82-07ff-4ea5-85bc-e18a78a968d9" configVersion="043d51cfe91a414c9dbb7bcdd8b9f12700000000">
 			<Metadata name="Catalog.Клиенты.Attribute.Телефон" id="6062e531-af76-447c-aa25-1002dcb46522"/>
 			<Metadata name="Catalog.Клиенты.Attribute.Адрес" id="7b4737dc-daf3-424b-8c7f-dd2b8e937515"/>
 			<Metadata name="Catalog.Клиенты.Attribute.Договор" id="8adb931f-3018-41e5-ae89-d65e03ecb060"/>
@@ -98,8 +98,8 @@
 			<Metadata name="Document.ПриходнаяНакладная.TabularSection.Состав.Attribute.Товар" id="d2c19956-9e9d-4034-9f47-a1b43c5555fe"/>
 			<Metadata name="Document.ПриходнаяНакладная.Attribute.Поставщик" id="fcb4832e-08eb-46df-bb6a-42a6ba690b60"/>
 		</Metadata>
-		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75" configVersion="ddf376cf84a60d4e9cb04153a7f5f76500000000"/>
-		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента.Form" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75.0" configVersion="ceab41a7566c2940a7760797df995e0d00000000"/>
+		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75" configVersion="0a7efcc9391c4c44aa3eddad6c708b9400000000"/>
+		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента.Form" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75.0" configVersion="eddf24fee367594b87d7f3284caaa17000000000"/>
 		<Metadata name="Document.ПриходнаяНакладная.ObjectModule" id="95bff073-9b7d-4b92-a2fa-d79fb6761729.0" configVersion="d00314ed50a70a40ab463d231c6460ed00000000"/>
 		<Metadata name="Document.РасходнаяНакладная" id="e768464a-71a3-4f2b-8c2c-8a13bcb348b1" configVersion="35525903d8bf2a499df6b713346a144000000000">
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Цена" id="026e8abc-fc01-48de-a835-00cba3029d43"/>
