@@ -12,6 +12,7 @@
 			<Metadata name="AccumulationRegister.Продажи.Resource.Количество" id="dafae912-c4de-43a9-8215-00038943f364"/>
 			<Metadata name="AccumulationRegister.Продажи.Dimension.Клиент" id="fdac0884-78f3-49c3-8bf3-69d24af68e99"/>
 		</Metadata>
+		<Metadata name="Catalog.ДоговорыКонтрагентов" id="fab41a2d-560d-46e6-a9cf-2fc5efbc339a" configVersion="4e688a587267f8489068b9d8c103577d00000000"/>
 		<Metadata name="Catalog.Клиенты" id="f82adf82-07ff-4ea5-85bc-e18a78a968d9" configVersion="043d51cfe91a414c9dbb7bcdd8b9f12700000000">
 			<Metadata name="Catalog.Клиенты.Attribute.Телефон" id="6062e531-af76-447c-aa25-1002dcb46522"/>
 			<Metadata name="Catalog.Клиенты.Attribute.Адрес" id="7b4737dc-daf3-424b-8c7f-dd2b8e937515"/>
@@ -27,7 +28,7 @@
 		<Metadata name="Catalog.Товары" id="95f91ea2-0bc9-4ddc-9474-a0825d425a5f" configVersion="3738bcc57ff1f04ba00316acdaf5f8df00000000">
 			<Metadata name="Catalog.Товары.Attribute.Производитель" id="e2670629-001b-4c8b-a3cb-b2865f75f593"/>
 		</Metadata>
-		<Metadata name="Configuration.ЯзыкЗапросов" id="f67f269f-fdf4-4394-80ed-ad6861d41fda" configVersion="5246dc795c45e6459abd6d1360e2ef4600000000"/>
+		<Metadata name="Configuration.ЯзыкЗапросов" id="f67f269f-fdf4-4394-80ed-ad6861d41fda" configVersion="6e36f406cc93a64b994e9290c040cae900000000"/>
 		<Metadata name="Configuration.ЯзыкЗапросов.HomePageWorkArea" id="9ab5c2bb-364c-4318-bfc3-00135096f0f7.8" configVersion="59344095b007714ab73acb002c637f5000000000"/>
 		<Metadata name="Configuration.ЯзыкЗапросов.MainSectionCommandInterface" id="9ab5c2bb-364c-4318-bfc3-00135096f0f7.9" configVersion="98e2ad9c30c36e4aae9187771149175800000000"/>
 		<Metadata name="DataProcessor.КонсольЗапросов" id="1803631e-4f83-4b95-939d-065a9b89770c" configVersion="0e6ca5a9cfcc07429fbbdccb5dc8eaf500000000">
