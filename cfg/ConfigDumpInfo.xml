@@ -103,7 +103,11 @@
 		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75" configVersion="a7ddddcc8ba8844b8edf7938554f7d1300000000"/>
 		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента.Form" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75.0" configVersion="66b385727c785f4da7cb0360f5832cdd00000000"/>
 		<Metadata name="Document.ПриходнаяНакладная.ObjectModule" id="95bff073-9b7d-4b92-a2fa-d79fb6761729.0" configVersion="d00314ed50a70a40ab463d231c6460ed00000000"/>
+<<<<<<< HEAD
 		<Metadata name="Document.РасходнаяНакладная" id="e768464a-71a3-4f2b-8c2c-8a13bcb348b1" configVersion="9a49e9dc9dd7dc46b40180eab4d3ccff00000000">
+=======
+		<Metadata name="Document.РасходнаяНакладная" id="e768464a-71a3-4f2b-8c2c-8a13bcb348b1" configVersion="3f75267443245045ae6aa2b00056017200000000">
+>>>>>>> 2f715025b641b7d308a75f12e0814ec93339adf6
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Цена" id="026e8abc-fc01-48de-a835-00cba3029d43"/>
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав" id="0970ee9c-74ca-4965-9191-397403fa5ac8"/>
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Товар" id="14e5c57b-be5b-4012-b1f1-dbe47d504a57"/>
