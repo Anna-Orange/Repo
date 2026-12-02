@@ -27,6 +27,12 @@
 				<Event name="OnChange">ПоставщикПриИзменении</Event>
 			</Events>
 		</InputField>
+		<InputField name="Договор" id="41">
+			<DataPath>Объект.Договор</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДоговорКонтекстноеМеню" id="42"/>
+			<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="43"/>
+		</InputField>
 		<Table name="Состав" id="10">
 			<Representation>List</Representation>
 			<AutoInsertNewRow>true</AutoInsertNewRow>
