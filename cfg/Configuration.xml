@@ -274,6 +274,7 @@
 			<Catalog>Товары</Catalog>
 			<Catalog>Поставщики</Catalog>
 			<Catalog>РасчетныеСчета</Catalog>
+			<Catalog>ДоговорыКонтрагентов</Catalog>
 			<Document>Событие</Document>
 			<Document>ЗаказТовара</Document>
 			<Document>ПриходнаяНакладная</Document>
