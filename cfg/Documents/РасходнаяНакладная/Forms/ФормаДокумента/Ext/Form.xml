@@ -18,6 +18,12 @@
 			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
 			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
 		</InputField>
+		<InputField name="Договор" id="38">
+			<DataPath>Объект.Договор</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДоговорКонтекстноеМеню" id="39"/>
+			<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="40"/>
+		</InputField>
 		<InputField name="Поставщик" id="7">
 			<DataPath>Объект.Покупатель</DataPath>
 			<EditMode>EnterOnInput</EditMode>
