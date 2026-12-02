@@ -24,6 +24,12 @@
 			<ContextMenu name="ПоставщикКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="ПоставщикРасширеннаяПодсказка" id="9"/>
 		</InputField>
+		<InputField name="Договор" id="38">
+			<DataPath>Объект.Договор</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДоговорКонтекстноеМеню" id="39"/>
+			<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="40"/>
+		</InputField>
 		<Table name="Состав" id="10">
 			<Representation>List</Representation>
 			<AutoInsertNewRow>true</AutoInsertNewRow>

@@ -103,16 +103,18 @@
 		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75" configVersion="a7ddddcc8ba8844b8edf7938554f7d1300000000"/>
 		<Metadata name="Document.ПриходнаяНакладная.Form.ФормаДокумента.Form" id="88ba804b-4d2c-48ce-88ae-12f35c1f7d75.0" configVersion="66b385727c785f4da7cb0360f5832cdd00000000"/>
 		<Metadata name="Document.ПриходнаяНакладная.ObjectModule" id="95bff073-9b7d-4b92-a2fa-d79fb6761729.0" configVersion="d00314ed50a70a40ab463d231c6460ed00000000"/>
-		<Metadata name="Document.РасходнаяНакладная" id="e768464a-71a3-4f2b-8c2c-8a13bcb348b1" configVersion="35525903d8bf2a499df6b713346a144000000000">
+		<Metadata name="Document.РасходнаяНакладная" id="e768464a-71a3-4f2b-8c2c-8a13bcb348b1" configVersion="3f75267443245045ae6aa2b00056017200000000">
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Цена" id="026e8abc-fc01-48de-a835-00cba3029d43"/>
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав" id="0970ee9c-74ca-4965-9191-397403fa5ac8"/>
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Товар" id="14e5c57b-be5b-4012-b1f1-dbe47d504a57"/>
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Сумма" id="2c501013-84a3-4a9a-86fe-0a0ef01087c8"/>
+			<Metadata name="Document.РасходнаяНакладная.Attribute.Договор" id="34d99643-91d0-412a-bd70-a9a432f8fe73"/>
 			<Metadata name="Document.РасходнаяНакладная.Attribute.Покупатель" id="a6405b5a-add2-44b7-b046-430af8f72df2"/>
+			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Договор" id="d1585390-845e-4009-86b4-63f90c1c5bcd"/>
 			<Metadata name="Document.РасходнаяНакладная.TabularSection.Состав.Attribute.Количество" id="e043432b-d937-4bc7-ba08-572fbfae8812"/>
 		</Metadata>
-		<Metadata name="Document.РасходнаяНакладная.Form.ФормаДокумента" id="33a79ba4-1187-416b-8c91-c684ffef925b" configVersion="b8a6a508b870964fafb14ab189f4af5f00000000"/>
-		<Metadata name="Document.РасходнаяНакладная.Form.ФормаДокумента.Form" id="33a79ba4-1187-416b-8c91-c684ffef925b.0" configVersion="a506b97d5af7c64984aca563ad666aa600000000"/>
+		<Metadata name="Document.РасходнаяНакладная.Form.ФормаДокумента" id="33a79ba4-1187-416b-8c91-c684ffef925b" configVersion="719e5b00119dcd438ad0ac924257c7df00000000"/>
+		<Metadata name="Document.РасходнаяНакладная.Form.ФормаДокумента.Form" id="33a79ba4-1187-416b-8c91-c684ffef925b.0" configVersion="cd394874e4b3b04fb91de3d93951743400000000"/>
 		<Metadata name="Document.РасходнаяНакладная.Form.ФормаДокумента.Help" id="33a79ba4-1187-416b-8c91-c684ffef925b.1" configVersion="8847b7b5a952ca478ba50049ebfc775600000000"/>
 		<Metadata name="Document.РасходнаяНакладная.Help" id="e768464a-71a3-4f2b-8c2c-8a13bcb348b1.1" configVersion="3e9171f8c4b7d74b95a2fcb872c0d43800000000"/>
 		<Metadata name="Document.РасходнаяНакладная.ManagerModule" id="e768464a-71a3-4f2b-8c2c-8a13bcb348b1.2" configVersion="c87e05b0fa545547aeb7381adac1ca5e00000000"/>
